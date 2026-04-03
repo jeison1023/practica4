@@ -1,0 +1,172 @@
+/* 🔹 SELECTOR UNIVERSAL (*) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🔹 SELECTOR DE ETIQUETA */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* 🔹 SELECTOR POR ID (#id) */
+#encabezado {
+    background-color: #34495e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 🔹 SELECTOR POR CLASE (.clase) */
+.descripcion {
+    font-style: italic;
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.menu {
+    background-color: #ecf0f1;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.destacado {
+    background-color: #f39c12;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.caja {
+    background-color: #3498db;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 3px solid #2980b9;
+}
+
+/* 🔹 SELECTOR DESCENDENTE (espacio) */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.caja p {
+    color: white;
+    font-weight: bold;
+}
+
+/* 🔹 SELECTOR HIJO DIRECTO (>) */
+.caja > span {
+    display: block;
+    background-color: rgba(255,255,255,0.2);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+/* 🔹 SELECTOR ADYACENTE (+) */
+h3 + p {
+    background-color: #e8f6f3;
+    padding: 15px;
+    border-left: 5px solid #27ae60;
+    margin: 10px 0;
+}
+
+/* 🔹 SELECTOR GENERAL DE HERMANOS (~) */
+h3 ~ p {
+    font-size: 1.05em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* 🔹 SELECTOR POR ATRIBUTO ([atributo]) */
+p[atributo-ejemplo="valor"] {
+    border: 2px dashed #e74c3c;
+    padding: 15px;
+    background-color: #fdf2f2;
+    margin: 20px 0;
+}
+
+/* 🔹 SELECTORES COMBINADOS */
+.menu .activo {
+    background-color: #3498db;
+    color: white !important;
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.4);
+}
+
+.contenedor .caja span {
+    color: #ecf0f1;
+    font-weight: bold;
+}
+
+/* 🔹 PROPIEDADES CSS ADICIONALES */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
+
+.activo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.6);
+}
+
+footer p {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* DISPLAY FLEX para el menú */
+nav ul {
+    display: flex;
+}
+
+/* WIDTH y HEIGHT específicos */
+#encabezado {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contenedor {
+    width: 90%;
+    min-height: 500px;
+}
